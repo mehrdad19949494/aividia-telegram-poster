@@ -356,9 +356,9 @@
     },
     "https://aividia.ir/mounjaro-prescription-indication/": {
       "title": "آمپول لاغری مانجارو: آیا این دارو برای شما مناسب است؟",
-      "published_at": "2026-10-25T10:47:22.775311",
+      "published_at": "2026-11-29T21:24:18.410825",
       "lastmod": "2026-09-15T23:54:42+00:00",
-      "telegram_message_id": 935
+      "telegram_message_id": 1428
     },
     "https://aividia.ir/what-is-mounjaro/": {
       "title": "آمپول مانجارو (Mounjaro) چیست؟ راهنمای جامع لاغری و دیابت",
@@ -2821,6 +2821,12 @@
       "title": "آمپول و قرص اسپارتینا: چند کیلو لاغر میکند و آیا شما کاندید مناسبی هستید؟",
       "published_at": "2026-11-29T18:03:43.544949",
       "message_id": 1424
+    },
+    {
+      "url": "https://aividia.ir/mounjaro-prescription-indication/",
+      "title": "آمپول لاغری مانجارو: آیا این دارو برای شما مناسب است؟",
+      "published_at": "2026-11-29T21:24:18.410825",
+      "message_id": 1428
     }
   ]
 }
