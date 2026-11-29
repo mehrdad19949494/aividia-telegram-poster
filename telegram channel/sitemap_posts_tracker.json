@@ -362,9 +362,9 @@
     },
     "https://aividia.ir/what-is-mounjaro/": {
       "title": "آمپول مانجارو (Mounjaro) چیست؟ راهنمای جامع لاغری و دیابت",
-      "published_at": "2026-10-25T13:48:52.995680",
+      "published_at": "2026-11-29T22:56:43.987029",
       "lastmod": "2026-09-15T23:37:04+00:00",
-      "telegram_message_id": 939
+      "telegram_message_id": 1431
     },
     "https://aividia.ir/mounjaro-drug-interaction/": {
       "title": "تداخلات دارویی مانجارو (تیرزپاتید): خطرات هیپوگلیسمی، قرص ضدبارداری و جراحی",
@@ -2827,6 +2827,12 @@
       "title": "آمپول لاغری مانجارو: آیا این دارو برای شما مناسب است؟",
       "published_at": "2026-11-29T21:24:18.410825",
       "message_id": 1428
+    },
+    {
+      "url": "https://aividia.ir/what-is-mounjaro/",
+      "title": "آمپول مانجارو (Mounjaro) چیست؟ راهنمای جامع لاغری و دیابت",
+      "published_at": "2026-11-29T22:56:43.987029",
+      "message_id": 1431
     }
   ]
 }
