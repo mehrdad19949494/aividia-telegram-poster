@@ -398,9 +398,9 @@
     },
     "https://aividia.ir/mounjaro-injection-guide/": {
       "title": "آموزش تصویری نحوه تزریق مانجارو (راهنمای گام‌به‌گام و توصیه‌های بالینی)",
-      "published_at": "2026-10-27T11:38:46.691565",
+      "published_at": "2026-12-02T07:07:32.537203",
       "lastmod": "2026-08-22T10:00:43+00:00",
-      "telegram_message_id": 963
+      "telegram_message_id": 1452
     },
     "https://aividia.ir/mounjaro-vs-ozempic/": {
       "title": "مقایسه تخصصی مانجارو و اوزمپیک (Ozempic)؛ نبرد آگونیست دوگانه GIP/GLP-1 با تک‌گانه در لاغری و دیابت",
@@ -2863,6 +2863,12 @@
       "title": "آمپول اسپارتینا (Spartina) چیست؟ راهنمای جامع مانجارو ایرانی برای لاغری و دیابت",
       "published_at": "2026-12-02T01:17:37.521642",
       "message_id": 1448
+    },
+    {
+      "url": "https://aividia.ir/mounjaro-injection-guide/",
+      "title": "آموزش تصویری نحوه تزریق مانجارو (راهنمای گام‌به‌گام و توصیه‌های بالینی)",
+      "published_at": "2026-12-02T07:07:32.537203",
+      "message_id": 1452
     }
   ]
 }
