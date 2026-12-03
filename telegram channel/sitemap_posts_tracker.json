@@ -434,9 +434,9 @@
     },
     "https://aividia.ir/darman-alergi-posti/": {
       "title": "درمان خانگی آلرژی پوستی: تسکین و پیشگیری طبیعی",
-      "published_at": "2026-10-28T18:58:20.822036",
+      "published_at": "2026-12-03T18:33:27.057163",
       "lastmod": "2026-08-01T20:03:37+00:00",
-      "telegram_message_id": 985
+      "telegram_message_id": 1472
     },
     "https://aividia.ir/allergy-posti-dar-kodakan/": {
       "title": "آلرژی پوستی در کودکان و نوزادان: علل و مراقبت",
@@ -2899,6 +2899,12 @@
       "title": "ویتیلیگو: علل، علائم، انواع و تشخیص پزشکی",
       "published_at": "2026-12-03T15:58:54.301946",
       "message_id": 1469
+    },
+    {
+      "url": "https://aividia.ir/darman-alergi-posti/",
+      "title": "درمان خانگی آلرژی پوستی: تسکین و پیشگیری طبیعی",
+      "published_at": "2026-12-03T18:33:27.057163",
+      "message_id": 1472
     }
   ]
 }
