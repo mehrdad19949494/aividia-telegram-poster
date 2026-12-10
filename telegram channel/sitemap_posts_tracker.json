@@ -554,9 +554,9 @@
     },
     "https://aividia.ir/perioral-facial-dermatitis/": {
       "title": "درماتیت صورت و دور دهان؛ علل سوزش و قرمزی صورت و درمان قطعی",
-      "published_at": "2026-11-02T22:23:41.489687",
+      "published_at": "2026-12-10T04:22:38.975236",
       "lastmod": "2026-07-26T19:59:25+00:00",
-      "telegram_message_id": 1055
+      "telegram_message_id": 1549
     },
     "https://aividia.ir/dermatitis-best-treatment/": {
       "title": "بهترین پماد و کرم برای درمان درماتیت؛ معرفی داروها، کورتون‌ها و ترمیم‌کننده‌های غیرکورتونی",
@@ -3019,6 +3019,12 @@
       "title": "درماتیت سبورئیک (اگزما چرب) چیست؟ علائم، علت قارچی و درمان شوره و التهاب سر و صورت",
       "published_at": "2026-12-10T00:16:01.733207",
       "message_id": 1545
+    },
+    {
+      "url": "https://aividia.ir/perioral-facial-dermatitis/",
+      "title": "درماتیت صورت و دور دهان؛ علل سوزش و قرمزی صورت و درمان قطعی",
+      "published_at": "2026-12-10T04:22:38.975236",
+      "message_id": 1549
     }
   ]
 }
