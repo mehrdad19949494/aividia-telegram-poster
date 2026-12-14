@@ -650,9 +650,9 @@
     },
     "https://aividia.ir/what-is-hives/": {
       "title": "کهیر چیست؟ علائم، علل و روش‌های تشخیص دقیق",
-      "published_at": "2026-11-06T20:00:13.905220",
+      "published_at": "2026-12-14T04:29:15.303125",
       "lastmod": "2026-07-24T10:24:03+00:00",
-      "telegram_message_id": 1111
+      "telegram_message_id": 1604
     },
     "https://aividia.ir/hives-in-children/": {
       "title": "کهیر در کودکان: علل، علائم و مراقبت‌های والدین",
@@ -3115,6 +3115,12 @@
       "title": "گال در کودکان و نوزادان: علائم خاص، راهنمای والدین",
       "published_at": "2026-12-14T01:12:46.992831",
       "message_id": 1601
+    },
+    {
+      "url": "https://aividia.ir/what-is-hives/",
+      "title": "کهیر چیست؟ علائم، علل و روش‌های تشخیص دقیق",
+      "published_at": "2026-12-14T04:29:15.303125",
+      "message_id": 1604
     }
   ]
 }
