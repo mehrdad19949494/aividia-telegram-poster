@@ -656,9 +656,9 @@
     },
     "https://aividia.ir/hives-in-children/": {
       "title": "کهیر در کودکان: علل، علائم و مراقبت‌های والدین",
-      "published_at": "2026-11-06T21:52:07.710324",
+      "published_at": "2026-12-14T06:52:15.004051",
       "lastmod": "2026-07-24T09:19:40+00:00",
-      "telegram_message_id": 1114
+      "telegram_message_id": 1608
     },
     "https://aividia.ir/skin-fungus-guide/": {
       "title": "قارچ پوستی: علائم، علل، انواع و روش‌های تشخیص دقیق",
@@ -3121,6 +3121,12 @@
       "title": "کهیر چیست؟ علائم، علل و روش‌های تشخیص دقیق",
       "published_at": "2026-12-14T04:29:15.303125",
       "message_id": 1604
+    },
+    {
+      "url": "https://aividia.ir/hives-in-children/",
+      "title": "کهیر در کودکان: علل، علائم و مراقبت‌های والدین",
+      "published_at": "2026-12-14T06:52:15.004051",
+      "message_id": 1608
     }
   ]
 }
