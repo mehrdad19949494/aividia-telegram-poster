@@ -16627,9 +16627,9 @@
     "has_photo": false,
     "photo_url": "",
     "utm_campaign": "post_1188_1830",
-    "status": "pending",
-    "published_at": null,
-    "telegram_message_id": null
+    "status": "published",
+    "published_at": "2026-12-15T09:46:47.429850",
+    "telegram_message_id": 1617
   },
   {
     "id": 1189,
