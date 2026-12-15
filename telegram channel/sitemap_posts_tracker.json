@@ -680,9 +680,9 @@
     },
     "https://aividia.ir/what-is-mole/": {
       "title": "خال پوستی چیست؟ انواع، علل تشکیل و علائم خطرناک",
-      "published_at": "2026-11-07T20:36:02.563928",
+      "published_at": "2026-12-15T13:05:54.928973",
       "lastmod": "2026-07-23T12:22:29+00:00",
-      "telegram_message_id": 1128
+      "telegram_message_id": 1622
     },
     "https://aividia.ir/night-itch-scabies/": {
       "title": "خارش شدید شبانه؛ آیا گال دارید؟ راه‌های تشخیص و درمان قطعی",
@@ -3145,6 +3145,12 @@
       "title": "زگیل چیست؟ انواع زگیل، علت، راه‌های تشخیص و درمان قطعی",
       "published_at": "2026-12-15T10:55:14.853362",
       "message_id": 1619
+    },
+    {
+      "url": "https://aividia.ir/what-is-mole/",
+      "title": "خال پوستی چیست؟ انواع، علل تشکیل و علائم خطرناک",
+      "published_at": "2026-12-15T13:05:54.928973",
+      "message_id": 1622
     }
   ]
 }
