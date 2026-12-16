@@ -716,9 +716,9 @@
     },
     "https://aividia.ir/prevalent-skin-disease-ai-diagnosis/": {
       "title": "انواع ضایعات پوستی شایع در ایران: هوش مصنوعی",
-      "published_at": "2026-11-09T19:56:54.093449",
+      "published_at": "2026-12-16T19:32:57.617255",
       "lastmod": "2026-07-14T13:25:30+00:00",
-      "telegram_message_id": 1149
+      "telegram_message_id": 1643
     },
     "https://aividia.ir/ai-vs-doctors-skin-diagnosis-accuracy/": {
       "title": "هوش مصنوعی در مقابل متخصص پوست: حقایق علمی درباره دقت و محدودیت‌های اسکنرهای پوست",
@@ -3181,6 +3181,12 @@
       "title": "تشخیص بیماری با هوش مصنوعی - معرفی مدل پیشرفته ی",
       "published_at": "2026-12-16T16:43:46.594857",
       "message_id": 1639
+    },
+    {
+      "url": "https://aividia.ir/prevalent-skin-disease-ai-diagnosis/",
+      "title": "انواع ضایعات پوستی شایع در ایران: هوش مصنوعی",
+      "published_at": "2026-12-16T19:32:57.617255",
+      "message_id": 1643
     }
   ]
 }
