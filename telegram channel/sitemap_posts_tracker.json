@@ -722,9 +722,9 @@
     },
     "https://aividia.ir/ai-vs-doctors-skin-diagnosis-accuracy/": {
       "title": "هوش مصنوعی در مقابل متخصص پوست: حقایق علمی درباره دقت و محدودیت‌های اسکنرهای پوست",
-      "published_at": "2026-11-09T23:03:59.704742",
+      "published_at": "2026-12-16T21:51:42.802713",
       "lastmod": "2026-07-14T13:12:33+00:00",
-      "telegram_message_id": 1153
+      "telegram_message_id": 1646
     },
     "https://aividia.ir/how-to-take-picture-ai-skin-analysis/": {
       "title": "راهنمای جامع عکاسی پزشکی با موبایل برای تشخیص هوش مصنوعی",
@@ -3187,6 +3187,12 @@
       "title": "انواع ضایعات پوستی شایع در ایران: هوش مصنوعی",
       "published_at": "2026-12-16T19:32:57.617255",
       "message_id": 1643
+    },
+    {
+      "url": "https://aividia.ir/ai-vs-doctors-skin-diagnosis-accuracy/",
+      "title": "هوش مصنوعی در مقابل متخصص پوست: حقایق علمی درباره دقت و محدودیت‌های اسکنرهای پوست",
+      "published_at": "2026-12-16T21:51:42.802713",
+      "message_id": 1646
     }
   ]
 }
