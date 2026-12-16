@@ -692,9 +692,9 @@
     },
     "https://aividia.ir/what-is-eczema/": {
       "title": "اگزما چیست؟ علائم، علل، انواع و تشخیص دقیق آن",
-      "published_at": "2026-11-08T16:09:14.867535",
+      "published_at": "2026-12-16T04:28:54.952583",
       "lastmod": "2026-07-23T10:51:34+00:00",
-      "telegram_message_id": 1135
+      "telegram_message_id": 1629
     },
     "https://aividia.ir/eczema-in-children/": {
       "title": "اگزما در کودکان و نوزادان: علائم، مراقبت و مدیریت والدین",
@@ -3157,6 +3157,12 @@
       "title": "خارش شدید شبانه؛ آیا گال دارید؟ راه‌های تشخیص و درمان قطعی",
       "published_at": "2026-12-16T01:55:58.666878",
       "message_id": 1625
+    },
+    {
+      "url": "https://aividia.ir/what-is-eczema/",
+      "title": "اگزما چیست؟ علائم، علل، انواع و تشخیص دقیق آن",
+      "published_at": "2026-12-16T04:28:54.952583",
+      "message_id": 1629
     }
   ]
 }
