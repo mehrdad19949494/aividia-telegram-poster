@@ -698,9 +698,9 @@
     },
     "https://aividia.ir/eczema-in-children/": {
       "title": "اگزما در کودکان و نوزادان: علائم، مراقبت و مدیریت والدین",
-      "published_at": "2026-11-08T18:25:16.881761",
+      "published_at": "2026-12-16T06:42:58.228041",
       "lastmod": "2026-07-23T10:30:45+00:00",
-      "telegram_message_id": 1139
+      "telegram_message_id": 1633
     },
     "https://aividia.ir/allergy-posti-anvae-va-darman/": {
       "title": "آلرژی پوستی: انواع، علائم و روش‌های تشخیص",
@@ -3163,6 +3163,12 @@
       "title": "اگزما چیست؟ علائم، علل، انواع و تشخیص دقیق آن",
       "published_at": "2026-12-16T04:28:54.952583",
       "message_id": 1629
+    },
+    {
+      "url": "https://aividia.ir/eczema-in-children/",
+      "title": "اگزما در کودکان و نوزادان: علائم، مراقبت و مدیریت والدین",
+      "published_at": "2026-12-16T06:42:58.228041",
+      "message_id": 1633
     }
   ]
 }
