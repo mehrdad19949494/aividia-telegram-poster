@@ -746,9 +746,9 @@
     },
     "https://aividia.ir/ai-skin-cancer-screening-with-aividia/": {
       "title": "تشخیص سرطان پوست با هوش مصنوعی: اسکن آنلاین و بررسی خال‌های مشکوک",
-      "published_at": "2026-11-10T20:31:23.984784",
+      "published_at": "2026-12-17T18:32:43.570987",
       "lastmod": "2026-07-13T14:04:46+00:00",
-      "telegram_message_id": 1167
+      "telegram_message_id": 1661
     },
     "https://aividia.ir/skin-infection-home-remedies/": {
       "title": "درمان خانگی عفونت پوستی: روشهای طبیعی و مراقبت اولیه",
@@ -3211,6 +3211,12 @@
       "title": "بهترین برنامه تشخیص بیماری پوستی با عکس: از گوگل لنز تا هوش مصنوعی",
       "published_at": "2026-12-17T15:56:43.163560",
       "message_id": 1657
+    },
+    {
+      "url": "https://aividia.ir/ai-skin-cancer-screening-with-aividia/",
+      "title": "تشخیص سرطان پوست با هوش مصنوعی: اسکن آنلاین و بررسی خال‌های مشکوک",
+      "published_at": "2026-12-17T18:32:43.570987",
+      "message_id": 1661
     }
   ]
 }
