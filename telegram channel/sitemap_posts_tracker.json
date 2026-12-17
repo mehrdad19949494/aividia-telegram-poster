@@ -752,9 +752,9 @@
     },
     "https://aividia.ir/skin-infection-home-remedies/": {
       "title": "درمان خانگی عفونت پوستی: روشهای طبیعی و مراقبت اولیه",
-      "published_at": "2026-11-10T22:02:16.724906",
+      "published_at": "2026-12-17T20:52:03.962158",
       "lastmod": "2026-07-13T11:04:49+00:00",
-      "telegram_message_id": 1170
+      "telegram_message_id": 1664
     },
     "https://aividia.ir/skin-infection-children/": {
       "title": "عفونت پوستی در کودکان و نوزادان — علل و مراقبت‌های ویژه",
@@ -3217,6 +3217,12 @@
       "title": "تشخیص سرطان پوست با هوش مصنوعی: اسکن آنلاین و بررسی خال‌های مشکوک",
       "published_at": "2026-12-17T18:32:43.570987",
       "message_id": 1661
+    },
+    {
+      "url": "https://aividia.ir/skin-infection-home-remedies/",
+      "title": "درمان خانگی عفونت پوستی: روشهای طبیعی و مراقبت اولیه",
+      "published_at": "2026-12-17T20:52:03.962158",
+      "message_id": 1664
     }
   ]
 }
