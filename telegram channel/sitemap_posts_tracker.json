@@ -770,9 +770,9 @@
     },
     "https://aividia.ir/avarez-posti-daruha/": {
       "title": "عوارض پوستی داروها: انواع، علائم، تشخیص و اقدامات اورژانسی",
-      "published_at": "2026-11-11T20:16:47.555587",
+      "published_at": "2026-12-18T20:53:34.192484",
       "lastmod": "2026-06-12T19:28:46+00:00",
-      "telegram_message_id": 1181
+      "telegram_message_id": 1677
     },
     "https://aividia.ir/darman-khanegi-rizesh-mu/": {
       "title": "درمان خانگی ریزش مو: ۲۵ روش طبیعی، تغذیه‌ای و علمی",
@@ -3235,6 +3235,12 @@
       "title": "بهترین داروها و کلینیک‌های درمان عفونت پوستی",
       "published_at": "2026-12-18T18:15:12.998829",
       "message_id": 1674
+    },
+    {
+      "url": "https://aividia.ir/avarez-posti-daruha/",
+      "title": "عوارض پوستی داروها: انواع، علائم، تشخیص و اقدامات اورژانسی",
+      "published_at": "2026-12-18T20:53:34.192484",
+      "message_id": 1677
     }
   ]
 }
