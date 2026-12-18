@@ -758,9 +758,9 @@
     },
     "https://aividia.ir/skin-infection-children/": {
       "title": "عفونت پوستی در کودکان و نوزادان — علل و مراقبت‌های ویژه",
-      "published_at": "2026-11-11T13:37:08.076865",
+      "published_at": "2026-12-18T15:53:24.607919",
       "lastmod": "2026-07-13T10:46:05+00:00",
-      "telegram_message_id": 1173
+      "telegram_message_id": 1670
     },
     "https://aividia.ir/skin-infection-treatment-clinics/": {
       "title": "بهترین داروها و کلینیک‌های درمان عفونت پوستی",
@@ -3223,6 +3223,12 @@
       "title": "درمان خانگی عفونت پوستی: روشهای طبیعی و مراقبت اولیه",
       "published_at": "2026-12-17T20:52:03.962158",
       "message_id": 1664
+    },
+    {
+      "url": "https://aividia.ir/skin-infection-children/",
+      "title": "عفونت پوستی در کودکان و نوزادان — علل و مراقبت‌های ویژه",
+      "published_at": "2026-12-18T15:53:24.607919",
+      "message_id": 1670
     }
   ]
 }
