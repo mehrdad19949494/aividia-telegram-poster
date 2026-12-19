@@ -782,9 +782,9 @@
     },
     "https://aividia.ir/rizesh-mu-introduction/": {
       "title": "ریزش مو: علل، انواع الگوها و روش‌های تشخیص",
-      "published_at": "2026-11-12T14:40:32.271668",
+      "published_at": "2026-12-19T15:05:51.335125",
       "lastmod": "2026-06-10T16:51:06+00:00",
-      "telegram_message_id": 1187
+      "telegram_message_id": 1684
     },
     "https://aividia.ir/vitiligo-darman-khanegi/": {
       "title": "مراقبت خانگی ویتیلیگو: روش‌های طبیعی و گیاهی",
@@ -3247,6 +3247,12 @@
       "title": "درمان خانگی ریزش مو: ۲۵ روش طبیعی، تغذیه‌ای و علمی",
       "published_at": "2026-12-19T11:30:57.469651",
       "message_id": 1680
+    },
+    {
+      "url": "https://aividia.ir/rizesh-mu-introduction/",
+      "title": "ریزش مو: علل، انواع الگوها و روش‌های تشخیص",
+      "published_at": "2026-12-19T15:05:51.335125",
+      "message_id": 1684
     }
   ]
 }
