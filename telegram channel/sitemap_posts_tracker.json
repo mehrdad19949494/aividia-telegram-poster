@@ -776,9 +776,9 @@
     },
     "https://aividia.ir/darman-khanegi-rizesh-mu/": {
       "title": "درمان خانگی ریزش مو: ۲۵ روش طبیعی، تغذیه‌ای و علمی",
-      "published_at": "2026-11-11T23:13:16.055212",
+      "published_at": "2026-12-19T11:30:57.469651",
       "lastmod": "2026-06-12T11:16:47+00:00",
-      "telegram_message_id": 1184
+      "telegram_message_id": 1680
     },
     "https://aividia.ir/rizesh-mu-introduction/": {
       "title": "ریزش مو: علل، انواع الگوها و روش‌های تشخیص",
@@ -3241,6 +3241,12 @@
       "title": "عوارض پوستی داروها: انواع، علائم، تشخیص و اقدامات اورژانسی",
       "published_at": "2026-12-18T20:53:34.192484",
       "message_id": 1677
+    },
+    {
+      "url": "https://aividia.ir/darman-khanegi-rizesh-mu/",
+      "title": "درمان خانگی ریزش مو: ۲۵ روش طبیعی، تغذیه‌ای و علمی",
+      "published_at": "2026-12-19T11:30:57.469651",
+      "message_id": 1680
     }
   ]
 }
