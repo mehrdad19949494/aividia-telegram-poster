@@ -794,9 +794,9 @@
     },
     "https://aividia.ir/skin-routine-introduction/": {
       "title": "روتین پوستی چیست؟ راهنمای جامع مراحل روزانه و شبانه",
-      "published_at": "2026-11-12T20:59:02.981505",
+      "published_at": "2026-12-19T19:59:39.108430",
       "lastmod": "2026-06-03T09:17:10+00:00",
-      "telegram_message_id": 1194
+      "telegram_message_id": 1691
     },
     "https://aividia.ir/dermatit-tamasi-dar-kodakan/": {
       "title": "درماتیت تماسی در کودکان: علل و مراقبت‌های ویژه",
@@ -3259,6 +3259,12 @@
       "title": "مراقبت خانگی ویتیلیگو: روش‌های طبیعی و گیاهی",
       "published_at": "2026-12-19T17:45:16.160925",
       "message_id": 1688
+    },
+    {
+      "url": "https://aividia.ir/skin-routine-introduction/",
+      "title": "روتین پوستی چیست؟ راهنمای جامع مراحل روزانه و شبانه",
+      "published_at": "2026-12-19T19:59:39.108430",
+      "message_id": 1691
     }
   ]
 }
