@@ -17565,9 +17565,9 @@
     "has_photo": true,
     "photo_url": "telegram channel/images/infographic_glp1_titration.jpg",
     "utm_campaign": "post_1255_1400",
-    "status": "pending",
-    "published_at": null,
-    "telegram_message_id": null
+    "status": "published",
+    "published_at": "2026-12-21T18:39:25.152600",
+    "telegram_message_id": 1711
   },
   {
     "id": 1256,
