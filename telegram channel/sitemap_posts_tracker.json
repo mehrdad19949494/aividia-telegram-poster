@@ -92,9 +92,9 @@
     },
     "https://aividia.ir/impetigo-pediatric-bacterial-infection/": {
       "title": "زردزخم در کودکان و نوزادان",
-      "published_at": "2026-11-17T23:41:33.914986",
+      "published_at": "2026-12-24T21:43:43.529583",
       "lastmod": "2026-08-31T16:14:52+00:00",
-      "telegram_message_id": 1266
+      "telegram_message_id": 1761
     },
     "https://aividia.ir/online-dermatology-consultation-ai-vs-doctor/": {
       "title": "مشاوره پوست آنلاین با هوش مصنوعی و ویزیت پزشک: مقایسه هزینه، سرعت و دقت در ایران",
@@ -3379,6 +3379,12 @@
       "title": "قارچ سر و کچلی قارچی در کودکان (Tinea Capitis)",
       "published_at": "2026-12-24T19:36:57.801491",
       "message_id": 1758
+    },
+    {
+      "url": "https://aividia.ir/impetigo-pediatric-bacterial-infection/",
+      "title": "زردزخم در کودکان و نوزادان",
+      "published_at": "2026-12-24T21:43:43.529583",
+      "message_id": 1761
     }
   ]
 }
