@@ -86,9 +86,9 @@
     },
     "https://aividia.ir/tinea-capitis-pediatric-scalp-fungus/": {
       "title": "قارچ سر و کچلی قارچی در کودکان (Tinea Capitis)",
-      "published_at": "2026-11-17T21:50:45.184944",
+      "published_at": "2026-12-24T19:36:57.801491",
       "lastmod": "2026-08-31T17:12:44+00:00",
-      "telegram_message_id": 1262
+      "telegram_message_id": 1758
     },
     "https://aividia.ir/impetigo-pediatric-bacterial-infection/": {
       "title": "زردزخم در کودکان و نوزادان",
@@ -3373,6 +3373,12 @@
       "title": "تفاوت جوش هورمونی و آکنه باکتریایی (Hormonal Acne vs Bacterial Acne)",
       "published_at": "2026-12-24T16:42:11.330415",
       "message_id": 1754
+    },
+    {
+      "url": "https://aividia.ir/tinea-capitis-pediatric-scalp-fungus/",
+      "title": "قارچ سر و کچلی قارچی در کودکان (Tinea Capitis)",
+      "published_at": "2026-12-24T19:36:57.801491",
+      "message_id": 1758
     }
   ]
 }
