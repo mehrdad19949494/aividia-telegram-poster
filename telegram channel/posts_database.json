@@ -18237,9 +18237,9 @@
     "has_photo": true,
     "photo_url": "telegram channel/images/infographic_skin_barrier.jpg",
     "utm_campaign": "post_1303_1100",
-    "status": "pending",
-    "published_at": null,
-    "telegram_message_id": null
+    "status": "published",
+    "published_at": "2026-12-26T12:45:38.734188",
+    "telegram_message_id": 1779
   },
   {
     "id": 1304,
