@@ -230,9 +230,9 @@
     },
     "https://aividia.ir/mounjaro-dosing-schedule-missed-dose/": {
       "title": "پروتکل‌های تنظیم دوز مانجارو: بهترین زمان تزریق و راهنمای دوزهای فراموش‌شده",
-      "published_at": "2026-11-24T16:59:37.819075",
+      "published_at": "2026-12-30T22:34:14.236795",
       "lastmod": "2026-09-16T00:13:31+00:00",
-      "telegram_message_id": 1350
+      "telegram_message_id": 1844
     },
     "https://aividia.ir/genital-scabies-master-guide/": {
       "title": "گال تناسلی در مردان و زنان: علائم، فرق با زگیل و هرپس + درمان محرمانه فوری توسط پزشک",
@@ -3517,6 +3517,12 @@
       "title": "شوره سر چرب در برابر خشک و اگزمای سبورئیک: علت پوسته ریزی، شامپوهای ضدشوره و درمان خانگی",
       "published_at": "2026-12-30T20:21:03.055542",
       "message_id": 1841
+    },
+    {
+      "url": "https://aividia.ir/mounjaro-dosing-schedule-missed-dose/",
+      "title": "پروتکل‌های تنظیم دوز مانجارو: بهترین زمان تزریق و راهنمای دوزهای فراموش‌شده",
+      "published_at": "2026-12-30T22:34:14.236795",
+      "message_id": 1844
     }
   ]
 }
