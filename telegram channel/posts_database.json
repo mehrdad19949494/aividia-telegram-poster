@@ -18909,9 +18909,9 @@
     "has_photo": true,
     "photo_url": "telegram channel/images/infographic_scabies_vs_eczema.jpg",
     "utm_campaign": "post_1351_0800",
-    "status": "pending",
-    "published_at": null,
-    "telegram_message_id": null
+    "status": "published",
+    "published_at": "2026-12-30T23:13:46.663223",
+    "telegram_message_id": 1845
   },
   {
     "id": 1352,
