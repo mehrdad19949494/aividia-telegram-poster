@@ -18993,9 +18993,9 @@
     "has_photo": true,
     "photo_url": "telegram channel/images/infographic_abcde_melanoma.jpg",
     "utm_campaign": "post_1357_1700",
-    "status": "pending",
-    "published_at": null,
-    "telegram_message_id": null
+    "status": "published",
+    "published_at": "2026-12-31T20:37:44.899580",
+    "telegram_message_id": 1852
   },
   {
     "id": 1358,
