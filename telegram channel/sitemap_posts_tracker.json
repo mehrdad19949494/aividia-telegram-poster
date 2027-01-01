@@ -260,9 +260,9 @@
     },
     "https://aividia.ir/fungal-infection-children/": {
       "title": "قارچ پوستی در کودکان: علائم، درمان ایمن و پیشگیری",
-      "published_at": "2026-11-25T19:29:35.170071",
+      "published_at": "2027-01-01T17:38:46.626018",
       "lastmod": "2026-09-14T22:12:07+00:00",
-      "telegram_message_id": 1368
+      "telegram_message_id": 1863
     },
     "https://aividia.ir/ai-skin-type-analyzer/": {
       "title": "تشخیص نوع پوست با هوش مصنوعی و طراحی علمی روتین پوستی خانگی",
@@ -3547,6 +3547,12 @@
       "title": "واسکولیت پوستی: انواع، علائم و روش‌های تشخیص",
       "published_at": "2027-01-01T14:32:33.691775",
       "message_id": 1859
+    },
+    {
+      "url": "https://aividia.ir/fungal-infection-children/",
+      "title": "قارچ پوستی در کودکان: علائم، درمان ایمن و پیشگیری",
+      "published_at": "2027-01-01T17:38:46.626018",
+      "message_id": 1863
     }
   ]
 }
